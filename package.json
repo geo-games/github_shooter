@@ -1,12 +1,11 @@
 {
-  "name": "gdevelop-p2p-server",
+  "name": "godot-lobby-server",
   "version": "1.0.0",
-  "description": "Egyszerű WebRTC signaling server GDevelop 3v3 játékhoz",
   "main": "server.js",
+  "dependencies": {
+    "ws": "^8.15.0"
+  },
   "scripts": {
     "start": "node server.js"
-  },
-  "dependencies": {
-    "ws": "^8.18.0"
   }
 }
