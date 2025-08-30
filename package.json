@@ -1,0 +1,12 @@
+{
+  "name": "gdevelop-p2p-server",
+  "version": "1.0.0",
+  "description": "Egyszerű WebRTC signaling server GDevelop 3v3 játékhoz",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
